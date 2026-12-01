@@ -10,8 +10,8 @@ interface CardProps {
 
 export function Card({ name, height, gender, number }: CardProps) {
     return (
-       <div className="border border-amber-700">
-            <p>{number}</p>
+       <div className="border border-gray-700 bg-blue-950 text-white">
+            <p className="border bg-green-900">Nº{number}</p>
             <h1>{name}</h1>
             <h3>{height}</h3>
             <p>{gender}</p>
